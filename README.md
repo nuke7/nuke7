@@ -4,8 +4,8 @@
 
 
 - 🤠 I'm Martin, a front-end developer from the EU.
-- 🎈 Fun facts: Tech b2b startup consulting, gaming
-- 🏁 Goal: to be a senior developer/Technical PO
+- 🎈 Fun facts: Tech b2b startup consulting, gaming, ai
+- 🏁 Goal: to be a Technical PO
 - 📚 **I have experience working with:** <br />
 
 
@@ -26,17 +26,6 @@
  </a>
 </p>
   
- <p align="center">
-<a href="https://github.com/anuraghazra/github-readme-stats" target="blank" onclick="return ! window.open(https://github.com/anuraghazra/github-readme-stats);">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nuke7&layout=compact&hide=html" />
-</a>
-  </p>
-
-
-  
-  
-
-
 
 **nuke7/nuke7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
